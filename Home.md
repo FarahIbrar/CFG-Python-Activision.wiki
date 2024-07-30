@@ -1,5 +1,16 @@
 # Kernel Density Estimate (KDE) - A Comprehensive Guide
 
+## Contents
+- What is KDE?
+- Why Use KDE?
+- How Does KDE Work?
+- When to Use KDE?
+- How to Create KDE Plots?
+- Choosing the Bandwidth
+- Why Bandwidth Matters?
+- Methods for Bandwidth Selection
+- Summary
+
 ## What is KDE?
 
 Kernel Density Estimate (KDE) is a statistical technique used to estimate the probability density function (PDF) of a continuous random variable. Unlike a histogram, which divides data into discrete bins, KDE provides a smooth, continuous curve that represents the underlying distribution of the data.
@@ -18,13 +29,13 @@ KDE is useful for:
 2. **Smoothing**: The kernel function is applied to every data point, and the resulting weighted values are summed to create a smooth curve.
 3. **Bandwidth**: The bandwidth parameter controls the width of the kernel function. A smaller bandwidth makes the curve more sensitive to data variations, while a larger bandwidth smooths out noise and provides a more generalized view.
 
-## When to Use KDE
+## When to Use KDE?
 
 - **Visualizing Continuous Data**: Ideal for datasets where you want to understand the distribution and density of continuous variables.
 - **Exploratory Data Analysis**: Useful for initial data exploration to detect patterns, peaks, and outliers.
 - **Comparative Studies**: Effective in comparing the distributions between multiple datasets or groups.
 
-## How to Create KDE Plots
+## How to Create KDE Plots?
 
 Here’s a step-by-step guide to creating KDE plots using Python libraries like Seaborn and Matplotlib.
 
@@ -104,12 +115,12 @@ Experiment with different bandwidths to find the best representation for your da
 
 The **bandwidth** parameter in KDE controls the width of the kernel function used to estimate the probability density function (PDF). Essentially, it determines how smooth or detailed the resulting density curve will be. 
 
-### Why Bandwidth Matters
+## Why Bandwidth Matters?
 
 - **Small Bandwidth**: Results in a more detailed, wavy curve that closely follows the data points. This can reveal fine details but may also highlight noise as distinct features.
 - **Large Bandwidth**: Results in a smoother, more generalized curve. This helps to emphasize the overall shape of the data distribution but may obscure important details.
 
-### Methods for Bandwidth Selection
+## Methods for Bandwidth Selection
 
 There are several methods for selecting the bandwidth. The most common ones are Scott’s Method and Silverman’s Method.
 
