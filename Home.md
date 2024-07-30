@@ -132,6 +132,7 @@ In Seaborn and other libraries, Scott’s method is often used by default, so yo
 #### 2. **Silverman’s Method**
 
 **Silverman’s Method** is another popular technique for bandwidth selection, which is particularly useful when you have a small dataset. The formula is:
+
 <img width="328" alt="image" src="https://github.com/user-attachments/assets/07d94cc8-aeb8-49b6-959b-83bf952e7ed8">
 
 **Advantages**:
